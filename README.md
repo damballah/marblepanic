@@ -19,3 +19,23 @@ Commandes au clavier : Espace, 0, flèches, 9 à 1, I J K L. Toutes les touches 
 Conceptualisé par Damballah Oueddo, réalisé avec Claude Opus 5.5.
 
 Jeu non officiel, sans lien avec un fabricant de jouets.
+
+Marble Panic — the skill game inspired by the one you already know.
+
+One steel marble, a board packed with plastic contraptions, 60 seconds on the clock. Your goal: ring the bell.
+
+Pump the marble up the tilting staircase, roll it along the parallel rods without dropping it in the pond, steer it across the holey tray, hop it from cup to cup, shoot it through the hoop, find your way out of the covered maze, grab it with the magnetic crane… then DING!
+
+Features:
+- 10 obstacles, each with its own control and its own physics
+- Classic mode (60 s, back to start if you drop the marble) and Practice mode (no time limit)
+- Two board editions: blue or green
+- Best time saved
+- Play with keyboard, mouse or touch: the mobile version switches on by itself
+- Three graphics quality levels, so it runs on modest PCs too
+
+Keyboard controls: Space, 0, arrow keys, 9 to 1, I J K L. Every key is listed in the game.
+
+Designed by Damballah Oueddo, built with Claude Opus 5.5.
+
+Unofficial game, not affiliated with any toy manufacturer.
