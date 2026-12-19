@@ -1,9 +1,15 @@
 <!DOCTYPE html>
+<!--
+  Marble Panic
+  Conceptualisé par Damballah Oueddo (github.com/damballah), réalisé avec Claude Opus 5.5.
+  Jeu non officiel, sans lien avec un fabricant de jouets.
+-->
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Marble Panic</title>
+<meta name="author" content="Damballah Oueddo">
 <meta name="claude:search" content="Marble Panic, jeu d'adresse mécanique en 3D jouable dans le navigateur, inspiré des jouets à bille des années 80. On guide une bille d'acier à travers escalier, barres parallèles, plateau inclinable, godets, cerceau, labyrinthe, grue aimantée et rampe jusqu'à la cloche, en moins de 60 secondes, avec les boutons du plateau, le clavier ou le tactile. Plateau en plastique bleu ou vert posé sur une table en bois, chronomètre en forme de maisonnette.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
@@ -87,6 +93,8 @@ body.mobile #toast{bottom:auto;top:90px}
 .choice{flex:1 1 150px;background:#efe6d2;border-radius:14px;padding:10px 12px 8px;text-align:left;min-height:44px;border:3px solid transparent}
 .choice[aria-pressed=true]{border-color:var(--blue);background:#fff}
 .choice small{display:block;font-weight:500;color:#555;line-height:1.25}
+.credit{margin:14px 0 0;font-size:14px;color:#555}
+.credit a{color:#1d4fb8;font-weight:700;text-decoration:underline;text-underline-offset:2px}
 .go.alt{background:var(--blue);box-shadow:0 4px 0 #10307a}
 #qRow .choice{flex-basis:110px}
 .go{background:var(--red);color:#fff;font-weight:800;font-size:22px;border-radius:16px;padding:10px 26px 7px;box-shadow:0 4px 0 #9b2318;min-height:48px}
@@ -117,6 +125,7 @@ body.mobile #toast{bottom:auto;top:90px}
       <button class="choice" data-q="high"><b>Élevée</b><small>ombres douces, reflets</small></button>
     </div>
     <div class="row" style="margin-top:14px"><button class="go" id="bGo">Nouvelle partie</button><button class="go alt" id="bResume" hidden>Reprendre</button></div>
+    <p class="credit">Conceptualisé par <a href="https://damballah.github.io/" target="_blank" rel="noopener">Damballah Oueddo</a>, réalisé avec Claude Opus 5.5</p>
   </div>
 </div>
 <div class="ov" id="ovKeys" hidden>
