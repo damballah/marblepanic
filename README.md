@@ -1,6 +1,6 @@
 ![Marble Panic](images/MarblePanic_presentation_FR.png)
 
-Marble Panic — le jeu d'adresse inspiré de celui que vous connaissez.
+##Marble Panic — le jeu d'adresse inspiré de celui que vous connaissez.
 
 Une bille d'acier, un plateau plein de mécanismes en plastique, 60 secondes au chrono. Ton but : faire sonner la cloche.
 
