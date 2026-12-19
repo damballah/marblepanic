@@ -20,7 +20,7 @@ Conceptualisé par Damballah Oueddo, réalisé avec Claude Opus 5.5.
 
 Jeu non officiel, sans lien avec un fabricant de jouets.
 
-Marble Panic — the skill game inspired by the one you already know.
+### Marble Panic — the skill game inspired by the one you already know.
 
 One steel marble, a board packed with plastic contraptions, 60 seconds on the clock. Your goal: ring the bell.
 
